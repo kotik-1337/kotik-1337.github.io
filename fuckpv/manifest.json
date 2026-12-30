@@ -10,17 +10,18 @@
       "files": 8
     },
     "levels": {
-      "bytes": 7204128,
+      "bytes": 25553928,
       "files": 2
     },
     "wasm": {
-      "bytes": 65885,
-      "files": 4
+      "bytes": 1347634,
+      "files": 7
     }
   },
   "contract": {
-    "abi_version": 1,
+    "abi_version": 2,
     "allow_memory_growth": true,
+    "app_js": "mt_web_app.js",
     "asyncify": false,
     "bridge_js": "mt_web_bridge.js",
     "entry_html": "index.html",
@@ -28,13 +29,16 @@
     "filesystem": 0,
     "format_version": 1,
     "initial_memory_bytes": 67108864,
+    "input_js": "mt_web_input.js",
     "level_submit_symbol": "mt_web_level_submit",
     "lto": false,
     "malloc": "emmalloc",
     "max_level_bytes": 67108864,
     "maximum_memory_bytes": 268435456,
     "pthreads": false,
+    "runtime_symbol": "mt_web_runtime_init",
     "stack_size_bytes": 1048576,
+    "storage_js": "mt_web_storage.js",
     "target": "mt_web",
     "webgl_max_version": 2,
     "webgl_min_version": 1
@@ -194,38 +198,56 @@
     {
       "category": "wasm",
       "path": "index.html",
-      "sha256": "c0541a6aa47de78075d0586760462d902afd6770472b5ba25fdaa1ee2dc8ea26",
-      "size": 2016
+      "sha256": "085497e18b1d7e8891dbd8a01875584d2f5290897d505c41b14c368227ea2a37",
+      "size": 4078
     },
     {
       "category": "levels",
       "path": "levels/bando/bando.mtlvl",
-      "sha256": "09821c644fb566c086476e0d84b460ef81c9d17fe52b16b2d2177f39f9120aba",
-      "size": 3365656
+      "sha256": "d8d36b7d2120f3f9394208de92dd87cec6bb97757373f4c3099b2dfe08c61b83",
+      "size": 12846380
     },
     {
       "category": "levels",
       "path": "levels/race_ring/race_ring.mtlvl",
-      "sha256": "8894164012fb79816beb76311666fd2920c104689e1e4bf422947629f0c4f533",
-      "size": 3838472
+      "sha256": "330fa6c25bb5dad509073607d54f5848486a88dbadee1edcd4f013fdbbed814c",
+      "size": 12707548
     },
     {
       "category": "wasm",
       "path": "mt_web.js",
-      "sha256": "eb6ee882fcb3c7ab00d2cf7a4ec814000afdb9cd8232f96baba4bc57a008b92e",
-      "size": 9415
+      "sha256": "99cbe7161bb04f50ddd46ca0a771a69220ebbaa3f84cb5ebc7fcdae45be3f37f",
+      "size": 77547
     },
     {
       "category": "wasm",
       "path": "mt_web.wasm",
-      "sha256": "07f74d43a29c8f1fa1177ba1007cb04c12bdb6d928aaff3528d556582df12742",
-      "size": 46050
+      "sha256": "cba9a06c096fc061fc7df6fee95637c41ad69fcd76d32ff0f4e187f856f727b4",
+      "size": 1224002
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web_app.js",
+      "sha256": "c56e4311834f4ad2b12dcd091664b4f3d09f6d7012dd22a02b6245ea9ada1a52",
+      "size": 15737
     },
     {
       "category": "wasm",
       "path": "mt_web_bridge.js",
-      "sha256": "1d86546f6a1f0a0e2758e13309efd7cc7e4c21aacfb5bf20846d463bc60e6e9f",
-      "size": 8404
+      "sha256": "8336acae74e5c4615e105d017a22c9390255d8f67236d875fff30c6057fe41b4",
+      "size": 8740
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web_input.js",
+      "sha256": "3fd85081ef4ce253b5f7b9cb129b9d98cade6dc9db7714f85fd1319167c447bf",
+      "size": 12514
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web_storage.js",
+      "sha256": "862274764af5b990aef28b9bf9583fa22666a894c42775686692725c385de7e5",
+      "size": 5016
     },
     {
       "category": "data",
@@ -266,7 +288,22 @@
   ],
   "format_version": 1,
   "totals": {
-    "bytes": 10718815,
-    "files": 37
+    "bytes": 30350364,
+    "files": 40
+  },
+  "web_levels": {
+    "core_webgl1": true,
+    "input_bytes": 7204128,
+    "levels": 2,
+    "lightmap_formats": {
+      "rgb565": 2
+    },
+    "output_bytes": 25553928,
+    "profile": "safe",
+    "requires_extensions": [],
+    "texture_formats": {
+      "r8": 2,
+      "rgba8": 31
+    }
   }
 }
