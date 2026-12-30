@@ -1,0 +1,272 @@
+{
+  "bundle": "fuckpv-web",
+  "categories": {
+    "assets": {
+      "bytes": 3127424,
+      "files": 23
+    },
+    "data": {
+      "bytes": 321378,
+      "files": 8
+    },
+    "levels": {
+      "bytes": 7204128,
+      "files": 2
+    },
+    "wasm": {
+      "bytes": 65885,
+      "files": 4
+    }
+  },
+  "contract": {
+    "abi_version": 1,
+    "allow_memory_growth": true,
+    "asyncify": false,
+    "bridge_js": "mt_web_bridge.js",
+    "entry_html": "index.html",
+    "environment": "web",
+    "filesystem": 0,
+    "format_version": 1,
+    "initial_memory_bytes": 67108864,
+    "level_submit_symbol": "mt_web_level_submit",
+    "lto": false,
+    "malloc": "emmalloc",
+    "max_level_bytes": 67108864,
+    "maximum_memory_bytes": 268435456,
+    "pthreads": false,
+    "stack_size_bytes": 1048576,
+    "target": "mt_web",
+    "webgl_max_version": 2,
+    "webgl_min_version": 1
+  },
+  "entry": "index.html",
+  "files": [
+    {
+      "category": "assets",
+      "path": "assets/ui/OFL-IBM-Plex.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "size": 4456
+    },
+    {
+      "category": "data",
+      "path": "assets/ui/manifest.json",
+      "sha256": "32f4798d8473f12eac64243fd3479e2e2317b482692d952b7aae137ee471299e",
+      "size": 12376
+    },
+    {
+      "category": "data",
+      "path": "assets/ui/metrics.json",
+      "sha256": "f6133192aa032a0e08309293929825b831b7efa5653525f84846fbae5ddfcfbf",
+      "size": 235554
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font.png",
+      "sha256": "7a8b156ec4846d4fe5bb062a1e9433b3d96282f987ad089f0ab822611bb24378",
+      "size": 6387
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font.r8",
+      "sha256": "61a106fa2a1aac3eea7d5f89ea0867896cb24ad6c2993dc1bfc183e0f7ad4b75",
+      "size": 131072
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_2x.png",
+      "sha256": "ee37cf87b0898ec8372002d02c1f88bccc9aa8d429cb0991751523045f4b0a70",
+      "size": 15298
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_2x.r8",
+      "sha256": "5ca93b704553ec18afff0d74b4658ec11c3cfb193e848b2b607b9a31e5ac77df",
+      "size": 524288
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_3x.png",
+      "sha256": "42c25d209c9c5daadaad4170bb20bc9a05374de3aca1207d05a7a239bd7e4db7",
+      "size": 24369
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_3x.r8",
+      "sha256": "e10d3a6c00da6d7691d7a2c170104e41f3c0e7f966e35beaed193af371d5d666",
+      "size": 1048576
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_lg.png",
+      "sha256": "b35966ceb00cd955a7c984a9341ff80d1cd69ceb4fb48b8f106ac6e2c3163113",
+      "size": 10353
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_lg.r8",
+      "sha256": "fb8ef411b474860b022c335ba404af40cf3326f1e38d220e6d347c4243ffe067",
+      "size": 262144
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small.png",
+      "sha256": "fdadec43f9b23035acfb0bb6a9a9937a5215ceb485834d7e2700af580becff0d",
+      "size": 4264
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small.r8",
+      "sha256": "c1b779dc2e713a0eea5e74c54f6bc6fad3a446b8073c7adfe1086e7d896caf79",
+      "size": 65536
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_2x.png",
+      "sha256": "b35966ceb00cd955a7c984a9341ff80d1cd69ceb4fb48b8f106ac6e2c3163113",
+      "size": 10353
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_2x.r8",
+      "sha256": "fb8ef411b474860b022c335ba404af40cf3326f1e38d220e6d347c4243ffe067",
+      "size": 262144
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_3x.png",
+      "sha256": "01030747cd1229d874c66a703a9b7842dba29ee9a490197e4d418c855f15ebe1",
+      "size": 17162
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_3x.r8",
+      "sha256": "b63291b80d8533c53413060b0d054d19f2ea2c237ec2ee00f167cd6837821dbb",
+      "size": 524288
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_lg.png",
+      "sha256": "569c15f3638f23e62b338a9798797b8100acd8f42041d3ebbc4484a123f506f7",
+      "size": 7253
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_small_lg.r8",
+      "sha256": "00e9241090a3d6503cc3812fd4b78a6d980b63a4ecf8bb2c86162b0ee665a41c",
+      "size": 131072
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_xs.png",
+      "sha256": "86b8f90ee27467b3c21e928a7517fb891bf79de272e91d4def530ce5d62bd74e",
+      "size": 3118
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_font_xs.r8",
+      "sha256": "881054c31e40911efa302fdf6191296c7246c601eb03f0ce1a4bc6bb929ed7ff",
+      "size": 32768
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_icons.png",
+      "sha256": "05408d25d594f51c51f9e44535c216f828427e4b1368e8388076f120c492697c",
+      "size": 1337
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_icons.rgba",
+      "sha256": "a7c68b11ca694d7ac6f70e303ccfa1380309fc6a787ca77492444da7215a49c1",
+      "size": 32768
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_panels.png",
+      "sha256": "7b2fef839a363f2cfea74dae7753f3a56519784f7d0015c84927f3ee7556e4a3",
+      "size": 226
+    },
+    {
+      "category": "assets",
+      "path": "assets/ui/ui_panels.rgba",
+      "sha256": "2820e91f6970f704b0c2921f36965ffd17c8c990804fd6a7072f349f944baeea",
+      "size": 8192
+    },
+    {
+      "category": "wasm",
+      "path": "index.html",
+      "sha256": "c0541a6aa47de78075d0586760462d902afd6770472b5ba25fdaa1ee2dc8ea26",
+      "size": 2016
+    },
+    {
+      "category": "levels",
+      "path": "levels/bando/bando.mtlvl",
+      "sha256": "09821c644fb566c086476e0d84b460ef81c9d17fe52b16b2d2177f39f9120aba",
+      "size": 3365656
+    },
+    {
+      "category": "levels",
+      "path": "levels/race_ring/race_ring.mtlvl",
+      "sha256": "8894164012fb79816beb76311666fd2920c104689e1e4bf422947629f0c4f533",
+      "size": 3838472
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web.js",
+      "sha256": "eb6ee882fcb3c7ab00d2cf7a4ec814000afdb9cd8232f96baba4bc57a008b92e",
+      "size": 9415
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web.wasm",
+      "sha256": "07f74d43a29c8f1fa1177ba1007cb04c12bdb6d928aaff3528d556582df12742",
+      "size": 46050
+    },
+    {
+      "category": "wasm",
+      "path": "mt_web_bridge.js",
+      "sha256": "1d86546f6a1f0a0e2758e13309efd7cc7e4c21aacfb5bf20846d463bc60e6e9f",
+      "size": 8404
+    },
+    {
+      "category": "data",
+      "path": "presets/drone_3_cinewhoop.json",
+      "sha256": "a24a351fadeca9dd26e0c6ddb9d19f90cd07213e61c48c89dcf7228bd57c9ae8",
+      "size": 13973
+    },
+    {
+      "category": "data",
+      "path": "presets/drone_5_freestyle.json",
+      "sha256": "737066431cb51373720a814dfdd29172e1d517e3020fae63ccde879449da5371",
+      "size": 13937
+    },
+    {
+      "category": "data",
+      "path": "presets/drone_5_racing.json",
+      "sha256": "2c4baf3802faf57e73b73ac62a618e1d3533127a175722e44655295a0c75a2b7",
+      "size": 14337
+    },
+    {
+      "category": "data",
+      "path": "presets/drone_7_longrange.json",
+      "sha256": "e86c2abdc0efd0c4d241aea0f7f946644256fd69425cd4c6132efb57f499eb3d",
+      "size": 14196
+    },
+    {
+      "category": "data",
+      "path": "presets/drone_7_racing.json",
+      "sha256": "362bd6d3e0d1a04a64a551f411f37bbe07e11663ab5729cdebeeb2a4bac88e76",
+      "size": 14243
+    },
+    {
+      "category": "data",
+      "path": "presets/input_profile_elrs.json",
+      "sha256": "aab3a18a94284be8413afc86525c688636f85df766110bafcbac86b6d69f553a",
+      "size": 2762
+    }
+  ],
+  "format_version": 1,
+  "totals": {
+    "bytes": 10718815,
+    "files": 37
+  }
+}
