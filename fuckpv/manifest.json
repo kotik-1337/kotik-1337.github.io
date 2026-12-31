@@ -14,7 +14,7 @@
       "files": 4
     },
     "wasm": {
-      "bytes": 1469230,
+      "bytes": 1479894,
       "files": 7
     }
   },
@@ -228,20 +228,20 @@
     {
       "category": "wasm",
       "path": "mt_web.js",
-      "sha256": "5b32386bd84205d58315285ecb6b1ef7799c2957e0fd97aa2d6f24b65acbeea6",
-      "size": 78525
+      "sha256": "0856bab1e340eafd06d9f95a8be126438742795c4ed8a578ced1caad1e817107",
+      "size": 78679
     },
     {
       "category": "wasm",
       "path": "mt_web.wasm",
-      "sha256": "9bbf4ddc9dc744dbe176de0c07db18e40fee41a9fdc8f4d0f57e687e10b11438",
-      "size": 1310539
+      "sha256": "98503da4d9bcdaa35fd726a404e33db2d0dfc7f49ff61332b6e23054f534d021",
+      "size": 1315586
     },
     {
       "category": "wasm",
       "path": "mt_web_app.js",
-      "sha256": "ff811bece8ffb2ffe0f7f717a4cf865bd4d4301eeca3cc15096248a1effb74f7",
-      "size": 33251
+      "sha256": "96a67d422d905d99b0baf02c73e13932e44735cdaa47e3ae9a515037fc57b0bd",
+      "size": 34415
     },
     {
       "category": "wasm",
@@ -252,8 +252,8 @@
     {
       "category": "wasm",
       "path": "mt_web_input.js",
-      "sha256": "6c6bccaadcb9f0a25a314779ef546d80c2a906707bc62adf6348c34b9b6196ff",
-      "size": 28213
+      "sha256": "6b3b42155cf9d6d9d5079a34b8911a1e7fa5398a02944d0ce6a79b29edd07d63",
+      "size": 32512
     },
     {
       "category": "wasm",
@@ -330,7 +330,7 @@
   ],
   "format_version": 1,
   "totals": {
-    "bytes": 30482497,
+    "bytes": 30493161,
     "files": 47
   },
   "web_levels": {
