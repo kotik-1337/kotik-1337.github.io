@@ -6,15 +6,15 @@
       "files": 23
     },
     "data": {
-      "bytes": 321378,
-      "files": 8
+      "bytes": 330780,
+      "files": 13
     },
     "levels": {
       "bytes": 25555063,
       "files": 4
     },
     "wasm": {
-      "bytes": 1397163,
+      "bytes": 1466621,
       "files": 7
     }
   },
@@ -228,20 +228,20 @@
     {
       "category": "wasm",
       "path": "mt_web.js",
-      "sha256": "e4049fa263a67cde1239d12ef74819fc8621403a9d53279333ec1ba80eec0bc3",
-      "size": 78075
+      "sha256": "9e94a46dbc3653e51d14f1cd878564c08fad6e149c8c12672de5abeade7f7810",
+      "size": 78525
     },
     {
       "category": "wasm",
       "path": "mt_web.wasm",
-      "sha256": "50dae4480c823b17443af183f0d7791c63307a49fafeb821f44439cf16573a21",
-      "size": 1239911
+      "sha256": "c76bc31ac21eab8890e358051a44d2d0f5e0adb191a8aa707648ae25e26d8bb2",
+      "size": 1308539
     },
     {
       "category": "wasm",
       "path": "mt_web_app.js",
-      "sha256": "22b76beb86a23d79738c7ba3fc43b9e6489fc96043cbb44a5aac9f6f4aecef2d",
-      "size": 32942
+      "sha256": "748bbe0dedcdc245dfbee26b63500900f30be46478948043873fd63cfb2365a1",
+      "size": 33113
     },
     {
       "category": "wasm",
@@ -252,14 +252,44 @@
     {
       "category": "wasm",
       "path": "mt_web_input.js",
-      "sha256": "b3ce1ba803a9705ef07fc3d5d1c49b95a99cbe9813aa16c055ac5d7efa3e4db3",
-      "size": 27533
+      "sha256": "10ee7a4b4b94a07bfdadb7933e446fcfb8211d160a739267ca16906d9a40cc67",
+      "size": 27742
     },
     {
       "category": "wasm",
       "path": "mt_web_storage.js",
       "sha256": "862274764af5b990aef28b9bf9583fa22666a894c42775686692725c385de7e5",
       "size": 5016
+    },
+    {
+      "category": "data",
+      "path": "presets/control/drone_3_cinewhoop.json",
+      "sha256": "79765cc60ae44ac0054a16f0f6360a5ea89768985f292a6170b821e412e9a588",
+      "size": 1882
+    },
+    {
+      "category": "data",
+      "path": "presets/control/drone_5_freestyle.json",
+      "sha256": "6a7f06c549b8faa0f6e2ec1daa6af5ac6c05ef8527c1ac6e50065208d8ed7c2c",
+      "size": 1884
+    },
+    {
+      "category": "data",
+      "path": "presets/control/drone_5_racing.json",
+      "sha256": "9d43c9a8b608e87f3731874735a2e077ddce6a149936971b84ae34aefa53d7d2",
+      "size": 1875
+    },
+    {
+      "category": "data",
+      "path": "presets/control/drone_7_longrange.json",
+      "sha256": "5fe838950ced8372144c98ad4ef86b66e3827613ab0c92bc856efc81847372e4",
+      "size": 1886
+    },
+    {
+      "category": "data",
+      "path": "presets/control/drone_7_racing.json",
+      "sha256": "ab5ce0f03d8c0dfc586e13aed79d0d8166fd5f411b8184af5074813cd6b9a498",
+      "size": 1875
     },
     {
       "category": "data",
@@ -300,8 +330,8 @@
   ],
   "format_version": 1,
   "totals": {
-    "bytes": 30401028,
-    "files": 42
+    "bytes": 30479888,
+    "files": 47
   },
   "web_levels": {
     "core_webgl1": true,
