@@ -10,11 +10,11 @@
       "files": 8
     },
     "levels": {
-      "bytes": 25553928,
-      "files": 2
+      "bytes": 25555063,
+      "files": 4
     },
     "wasm": {
-      "bytes": 1347634,
+      "bytes": 1397163,
       "files": 7
     }
   },
@@ -198,14 +198,26 @@
     {
       "category": "wasm",
       "path": "index.html",
-      "sha256": "085497e18b1d7e8891dbd8a01875584d2f5290897d505c41b14c368227ea2a37",
-      "size": 4078
+      "sha256": "8fde2f335a05f3ca7bb0c693fb093dd023728c39f3d884863560c1a4e34f32fb",
+      "size": 4946
     },
     {
       "category": "levels",
       "path": "levels/bando/bando.mtlvl",
       "sha256": "d8d36b7d2120f3f9394208de92dd87cec6bb97757373f4c3099b2dfe08c61b83",
       "size": 12846380
+    },
+    {
+      "category": "levels",
+      "path": "levels/bando/level.i18n.json",
+      "sha256": "fe02a30a4e8a36be340e9220b8ea1cdd56eb02804f7063bcfad07bf125e15bb2",
+      "size": 741
+    },
+    {
+      "category": "levels",
+      "path": "levels/race_ring/level.i18n.json",
+      "sha256": "d84eb935baede27e4a4cd616ac487944c4af46d5be2ea348c60973a3e433c3a4",
+      "size": 394
     },
     {
       "category": "levels",
@@ -216,20 +228,20 @@
     {
       "category": "wasm",
       "path": "mt_web.js",
-      "sha256": "99cbe7161bb04f50ddd46ca0a771a69220ebbaa3f84cb5ebc7fcdae45be3f37f",
-      "size": 77547
+      "sha256": "e4049fa263a67cde1239d12ef74819fc8621403a9d53279333ec1ba80eec0bc3",
+      "size": 78075
     },
     {
       "category": "wasm",
       "path": "mt_web.wasm",
-      "sha256": "cba9a06c096fc061fc7df6fee95637c41ad69fcd76d32ff0f4e187f856f727b4",
-      "size": 1224002
+      "sha256": "50dae4480c823b17443af183f0d7791c63307a49fafeb821f44439cf16573a21",
+      "size": 1239911
     },
     {
       "category": "wasm",
       "path": "mt_web_app.js",
-      "sha256": "c56e4311834f4ad2b12dcd091664b4f3d09f6d7012dd22a02b6245ea9ada1a52",
-      "size": 15737
+      "sha256": "22b76beb86a23d79738c7ba3fc43b9e6489fc96043cbb44a5aac9f6f4aecef2d",
+      "size": 32942
     },
     {
       "category": "wasm",
@@ -240,8 +252,8 @@
     {
       "category": "wasm",
       "path": "mt_web_input.js",
-      "sha256": "3fd85081ef4ce253b5f7b9cb129b9d98cade6dc9db7714f85fd1319167c447bf",
-      "size": 12514
+      "sha256": "b3ce1ba803a9705ef07fc3d5d1c49b95a99cbe9813aa16c055ac5d7efa3e4db3",
+      "size": 27533
     },
     {
       "category": "wasm",
@@ -288,8 +300,8 @@
   ],
   "format_version": 1,
   "totals": {
-    "bytes": 30350364,
-    "files": 40
+    "bytes": 30401028,
+    "files": 42
   },
   "web_levels": {
     "core_webgl1": true,
