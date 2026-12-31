@@ -14,7 +14,7 @@
       "files": 4
     },
     "wasm": {
-      "bytes": 1466621,
+      "bytes": 1469230,
       "files": 7
     }
   },
@@ -204,7 +204,7 @@
     {
       "category": "levels",
       "path": "levels/bando/bando.mtlvl",
-      "sha256": "d8d36b7d2120f3f9394208de92dd87cec6bb97757373f4c3099b2dfe08c61b83",
+      "sha256": "5c7ee17b14a45119060889e682fe5bbcaffcef4feae9cd56d4cb99d0bbfa8c9b",
       "size": 12846380
     },
     {
@@ -222,26 +222,26 @@
     {
       "category": "levels",
       "path": "levels/race_ring/race_ring.mtlvl",
-      "sha256": "330fa6c25bb5dad509073607d54f5848486a88dbadee1edcd4f013fdbbed814c",
+      "sha256": "769807b6eff9d122dbc893b15e658709ba5b341c5d905c27c1f7db630ac4e5e1",
       "size": 12707548
     },
     {
       "category": "wasm",
       "path": "mt_web.js",
-      "sha256": "9e94a46dbc3653e51d14f1cd878564c08fad6e149c8c12672de5abeade7f7810",
+      "sha256": "5b32386bd84205d58315285ecb6b1ef7799c2957e0fd97aa2d6f24b65acbeea6",
       "size": 78525
     },
     {
       "category": "wasm",
       "path": "mt_web.wasm",
-      "sha256": "c76bc31ac21eab8890e358051a44d2d0f5e0adb191a8aa707648ae25e26d8bb2",
-      "size": 1308539
+      "sha256": "9bbf4ddc9dc744dbe176de0c07db18e40fee41a9fdc8f4d0f57e687e10b11438",
+      "size": 1310539
     },
     {
       "category": "wasm",
       "path": "mt_web_app.js",
-      "sha256": "748bbe0dedcdc245dfbee26b63500900f30be46478948043873fd63cfb2365a1",
-      "size": 33113
+      "sha256": "ff811bece8ffb2ffe0f7f717a4cf865bd4d4301eeca3cc15096248a1effb74f7",
+      "size": 33251
     },
     {
       "category": "wasm",
@@ -252,8 +252,8 @@
     {
       "category": "wasm",
       "path": "mt_web_input.js",
-      "sha256": "10ee7a4b4b94a07bfdadb7933e446fcfb8211d160a739267ca16906d9a40cc67",
-      "size": 27742
+      "sha256": "6c6bccaadcb9f0a25a314779ef546d80c2a906707bc62adf6348c34b9b6196ff",
+      "size": 28213
     },
     {
       "category": "wasm",
@@ -330,7 +330,7 @@
   ],
   "format_version": 1,
   "totals": {
-    "bytes": 30479888,
+    "bytes": 30482497,
     "files": 47
   },
   "web_levels": {
